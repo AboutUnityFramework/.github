@@ -1,90 +1,45 @@
 # Unity 框架与配套项目
 
-框架本体、基于框架的完整项目、模板、适配和专用工具。按框架名称聚合，同步提供游戏和 UI 入口。
+按框架名查找主库、插件、工具和实战项目。示例可以跨组织访问，依赖版本以项目说明为准。
 
-## 按任务查找
+[返回 Unity 总目录](https://github.com/AboutUnity)　·　[游戏与完整项目](https://github.com/AboutUnityGame)　·　[界面与交互](https://github.com/AboutUnityUI)　·　[编辑器与生产工具](https://github.com/AboutUnityEditor)　·　[性能分析与优化](https://github.com/AboutUnityOptimizing)
 
-- FairyGUI · [FairyGUI-unity](https://github.com/AboutUnityFramework/FairyGUI-unity)
-- BepInEx · [BepInEx](https://github.com/AboutUnityFramework/BepInEx)
-- LeoECS Lite · [ecslite](https://github.com/AboutUnityFramework/ecslite)
-- ET · [ETPro](https://github.com/AboutUnityFramework/ETPro)
-- QFramework · [QFramework](https://github.com/AboutUnityFramework/QFramework)
+## 联网与同步
 
-先找框架名，再找示例、适配层和工具。LeoECS 与 LeoECS Lite 分列。
+- **FishNet · 第三人称客户端预测与 Steam 适配**　[FishNet-ThirdPersonPrediction](https://github.com/AboutUnityFramework/FishNet-ThirdPersonPrediction) · [FishySteamworks](https://github.com/AboutUnityFramework/FishySteamworks)
+- **Fantasy · 核心与 Unity 端**　[Fantasy](https://github.com/AboutUnityFramework/Fantasy) · [Fantasy.Unity](https://github.com/AboutUnityFramework/Fantasy.Unity)
+- **ET · 示例、网络拆分与多人玩法**　[ETPro](https://github.com/AboutUnityFramework/ETPro) · [GameNetty](https://github.com/AboutUnityFramework/GameNetty) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes)
+- **帧同步 · 不同实现与示例**　[LockstepFramework_bazhi](https://github.com/AboutUnityFramework/LockstepFramework_bazhi) · [LockstepRTSEngine](https://github.com/AboutUnityFramework/LockstepRTSEngine) · [UnityLockStepDemo](https://github.com/AboutUnityFramework/UnityLockStepDemo)
+- **多人协作示例**　[com.unity.multiplayer.samples.coop](https://github.com/AboutUnityFramework/com.unity.multiplayer.samples.coop)
 
-## 相关目录
+## 插件与界面
 
-- [Unity 开发 · 总目录与通用组件](https://github.com/AboutUnity)
-- [Unity 游戏与完整项目](https://github.com/AboutUnityGame)
-- [Unity 编辑器与生产工具](https://github.com/AboutUnityEditor)
-- [Unity 界面与交互](https://github.com/AboutUnityUI)
+- **BepInEx · 主库、屏幕控制台与通用插件**　[BepInEx](https://github.com/AboutUnityFramework/BepInEx) · [DeveloperConsole](https://github.com/AboutUnityFramework/DeveloperConsole) · [BepInEx.Utility](https://github.com/AboutUnity/BepInEx.Utility) · [BepisPlugins](https://github.com/AboutUnity/BepisPlugins)
+- **FairyGUI · 主库、工作流与代码生成**　[FairyGUI-unity](https://github.com/AboutUnityFramework/FairyGUI-unity) · [FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow) · [fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code) · [Unity-Xlua-FairyGui-AssetBundle](https://github.com/AboutUnityFramework/Unity-Xlua-FairyGui-AssetBundle)
+- **界面绑定与 MVVM**　[loxodon-framework](https://github.com/AboutUnityFramework/loxodon-framework) · [Unity-Weld](https://github.com/AboutUnityFramework/Unity-Weld) · [ugui-mvvm](https://github.com/AboutUnityFramework/ugui-mvvm)
 
-## 专题索引
+## 项目架构
 
-### BepInEx
+- **QFramework · 框架与联机赛车**　[QFramework](https://github.com/AboutUnityFramework/QFramework) · [CrazyCar](https://github.com/AboutUnityFramework/CrazyCar)
+- **Game Framework · 塔防示例**　[TowerDefense-GameFramework-Demo](https://github.com/AboutUnityFramework/TowerDefense-GameFramework-Demo)
+- **通用框架**　[CosmosFramework](https://github.com/AboutUnityFramework/CosmosFramework) · [JKFrame](https://github.com/AboutUnityFramework/JKFrame) · [MotionFramework](https://github.com/AboutUnityFramework/MotionFramework)
+- **OxGKit 工具集**　[OxGKit](https://github.com/AboutUnity/OxGKit)
+- **OxGFrame 框架**　[OxGFrame](https://github.com/AboutUnityFramework/OxGFrame)
+- **依赖注入**　[VContainer](https://github.com/AboutUnityFramework/VContainer) · [strangeioc](https://github.com/AboutUnityFramework/strangeioc)
+- **战斗与玩法**　[GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay) · [EGamePlay](https://github.com/AboutUnityFramework/EGamePlay)
 
-- [BepInEx.Utility](https://github.com/AboutUnity/BepInEx.Utility)
-- [BepisPlugins](https://github.com/AboutUnity/BepisPlugins)
-- [DeveloperConsole](https://github.com/Game-Challenge/DeveloperConsole)
+## 实体组件系统（ECS）
 
-### DOTS
+- **LeoECS · 井字棋**　[TicToe](https://github.com/AboutUnityFramework/TicToe)
+- **LeoECS Lite · 主库与调试器**　[ecslite](https://github.com/AboutUnityFramework/ecslite) · [EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
+- **DragonECS · 小行星示例**　[asteroids](https://github.com/AboutUnityFramework/asteroids)
+- **DOTS · 入门与系统示例**　[DOTSSample](https://github.com/AboutUnityFramework/DOTSSample) · [ECS_UtilityAI](https://github.com/AboutUnityFramework/ECS_UtilityAI) · [Voxelman](https://github.com/AboutUnityFramework/Voxelman) · [AngryBots_ECS](https://github.com/AboutUnityFramework/AngryBots_ECS)
+- **DOTS · 游戏与联网**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · [ECSCombat](https://github.com/AboutUnityFramework/ECSCombat) · [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO)
+- **Entitas · 回放、街机与回合示例**　[Entitas-Replay-Demo](https://github.com/AboutUnityFramework/Entitas-Replay-Demo) · [AsteroidsEntitas](https://github.com/AboutUnityFramework/AsteroidsEntitas) · [entitas-2d-roguelike](https://github.com/AboutUnityFramework/entitas-2d-roguelike) · [bubble-pop-entitas-example](https://github.com/AboutUnityFramework/bubble-pop-entitas-example)
+- **Latios · 框架与演示**　[Latios-Framework](https://github.com/AboutUnityFramework/Latios-Framework) · [LatiosFrameworkMiniDemos](https://github.com/AboutUnityFramework/LatiosFrameworkMiniDemos) · [Kinemation-Skinning-Prototype](https://github.com/AboutUnityFramework/Kinemation-Skinning-Prototype)
+- **Morpeh 与辅助工具**　[morpeh](https://github.com/AboutUnityFramework/morpeh) · [morpeh.helpers](https://github.com/AboutUnityFramework/morpeh.helpers)
+- **其他 ECS 实现**　[Ecstasy](https://github.com/AboutUnityFramework/Ecstasy) · [ecs](https://github.com/AboutUnityFramework/ecs)
 
-- [DOTSSample](https://github.com/AboutUnityFramework/DOTSSample)
-- [ECS_UtilityAI](https://github.com/AboutUnityFramework/ECS_UtilityAI)
-- [MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS)
-- [Voxelman](https://github.com/AboutUnityFramework/Voxelman)
-- [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins)
-- [ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample)
-
-### DragonECS
-
-- [asteroids](https://github.com/AboutUnityFramework/asteroids) · 使用 DragonECS 实现的小行星游戏示例。
-
-### ECS
-
-- [Ecstasy](https://github.com/AboutUnityFramework/Ecstasy)
-- [ecs](https://github.com/AboutUnityFramework/ecs)
-
-### ET
-
-- [GameNetty](https://github.com/AboutUnityFramework/GameNetty)
-
-### FairyGUI
-
-- [FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow)
-- [fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code)
-
-### Fantasy
-
-- [Fantasy](https://github.com/AboutUnityFramework/Fantasy)
-- [Fantasy.Unity](https://github.com/AboutUnityFramework/Fantasy.Unity)
-
-### FishNet
-
-- [FishySteamworks](https://github.com/AboutUnityFramework/FishySteamworks)
-- [FishNet-ThirdPersonPrediction](https://github.com/Game-Challenge/FishNet-ThirdPersonPrediction)
-
-### LeoECS
-
-- [TicToe](https://github.com/AboutUnityFramework/TicToe)
-
-### LeoECS Lite
-
-- [EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
-
-### OxGKit
-
-- [OxGKit](https://github.com/AboutUnity/OxGKit) · OxGKit 模块化子系统和编辑器扩展，独立编目。
-
-### 帧同步
-
-- [LockstepFramework_bazhi](https://github.com/AboutUnityFramework/LockstepFramework_bazhi)
-- [LockstepRTSEngine](https://github.com/AboutUnityFramework/LockstepRTSEngine)
-- [UnityLockStepDemo](https://github.com/AboutUnityFramework/UnityLockStepDemo)
-
-### 玩法架构
-
-- [GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay)
-
+---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityFramework/repositories)
