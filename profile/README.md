@@ -40,6 +40,10 @@
 - **Morpeh 与辅助工具**　[morpeh](https://github.com/AboutUnityFramework/morpeh) · [morpeh.helpers](https://github.com/AboutUnityFramework/morpeh.helpers)
 - **其他 ECS 实现**　[Ecstasy](https://github.com/AboutUnityFramework/Ecstasy) · [ecs](https://github.com/AboutUnityFramework/ecs)
 
+## 同名项目怎么选
+
+- **模块化框架**　[773421 的模块和生成工具](https://github.com/AboutUnityFramework/MyUnityFrameWork) · [kisence-mian 的模块实现](https://github.com/AboutUnityFramework/MyUnityFrameWork_kisence-mian)
+
 ---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityFramework/repositories)
