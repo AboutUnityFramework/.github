@@ -6,6 +6,8 @@
 
 ## 联网与同步
 
+[NetCoreGameServer（Unity 聊天客户端与 .NET 服务端）](https://github.com/AboutUnityFramework/NetCoreGameServer)
+
 - **FishNet · 第三人称客户端预测与 Steam 适配**　[FishNet-ThirdPersonPrediction](https://github.com/AboutUnityFramework/FishNet-ThirdPersonPrediction) · [FishySteamworks](https://github.com/AboutUnityFramework/FishySteamworks)
 - **Fantasy · 核心与 Unity 端**　[Fantasy](https://github.com/AboutUnityFramework/Fantasy) · [Fantasy.Unity](https://github.com/AboutUnityFramework/Fantasy.Unity)
 - **ET · 示例、网络拆分与多人玩法**　[ETPro](https://github.com/AboutUnityFramework/ETPro) · [GameNetty](https://github.com/AboutUnityFramework/GameNetty) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes)
