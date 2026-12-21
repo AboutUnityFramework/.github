@@ -14,7 +14,7 @@
 
 ## 插件与界面
 
-- **BepInEx · 主库、屏幕控制台与通用插件**　[BepInEx](https://github.com/AboutUnityFramework/BepInEx) · [DeveloperConsole](https://github.com/AboutUnityFramework/DeveloperConsole) · [BepInEx.Utility](https://github.com/AboutUnity/BepInEx.Utility) · [BepisPlugins](https://github.com/AboutUnity/BepisPlugins)
+- **BepInEx · 主库、屏幕控制台与通用插件**　[BepInEx](https://github.com/AboutUnityFramework/BepInEx) · [DeveloperConsole](https://github.com/AboutUnityFramework/DeveloperConsole) · [BepInEx.Utility](https://github.com/AboutUnityFramework/BepInEx.Utility) · [BepisPlugins](https://github.com/AboutUnityFramework/BepisPlugins)
 - **FairyGUI · 主库、工作流与代码生成**　[FairyGUI-unity](https://github.com/AboutUnityFramework/FairyGUI-unity) · [FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow) · [fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code) · [Unity-Xlua-FairyGui-AssetBundle](https://github.com/AboutUnityFramework/Unity-Xlua-FairyGui-AssetBundle)
 - **界面绑定与 MVVM**　[loxodon-framework](https://github.com/AboutUnityFramework/loxodon-framework) · [Unity-Weld](https://github.com/AboutUnityFramework/Unity-Weld) · [ugui-mvvm](https://github.com/AboutUnityFramework/ugui-mvvm)
 
@@ -23,7 +23,7 @@
 - **QFramework · 框架与联机赛车**　[QFramework](https://github.com/AboutUnityFramework/QFramework) · [CrazyCar](https://github.com/AboutUnityFramework/CrazyCar)
 - **Game Framework · 塔防示例**　[TowerDefense-GameFramework-Demo](https://github.com/AboutUnityFramework/TowerDefense-GameFramework-Demo)
 - **通用框架**　[CosmosFramework](https://github.com/AboutUnityFramework/CosmosFramework) · [JKFrame](https://github.com/AboutUnityFramework/JKFrame) · [MotionFramework](https://github.com/AboutUnityFramework/MotionFramework)
-- **OxGKit 工具集**　[OxGKit](https://github.com/AboutUnity/OxGKit)
+- **OxGKit 工具集**　[AboutUnity/OxGKit](https://github.com/AboutUnity/OxGKit)
 - **OxGFrame 框架**　[OxGFrame](https://github.com/AboutUnityFramework/OxGFrame)
 - **依赖注入**　[VContainer](https://github.com/AboutUnityFramework/VContainer) · [strangeioc](https://github.com/AboutUnityFramework/strangeioc)
 - **战斗与玩法**　[GenshinGamePlay](https://github.com/AboutUnityFramework/GenshinGamePlay) · [EGamePlay](https://github.com/AboutUnityFramework/EGamePlay)
@@ -34,7 +34,7 @@
 - **LeoECS Lite · 主库与调试器**　[ecslite](https://github.com/AboutUnityFramework/ecslite) · [EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
 - **DragonECS · 小行星示例**　[asteroids](https://github.com/AboutUnityFramework/asteroids)
 - **DOTS · 入门与系统示例**　[DOTSSample](https://github.com/AboutUnityFramework/DOTSSample) · [ECS_UtilityAI](https://github.com/AboutUnityFramework/ECS_UtilityAI) · [Voxelman](https://github.com/AboutUnityFramework/Voxelman) · [AngryBots_ECS](https://github.com/AboutUnityFramework/AngryBots_ECS)
-- **DOTS · 游戏与联网**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · [ECSCombat](https://github.com/AboutUnityFramework/ECSCombat) · [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO)
+- **DOTS · 游戏与联网**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [AboutUnityGame/ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · [ECSCombat](https://github.com/AboutUnityFramework/ECSCombat) · [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO)
 - **Entitas · 回放、街机与回合示例**　[Entitas-Replay-Demo](https://github.com/AboutUnityFramework/Entitas-Replay-Demo) · [AsteroidsEntitas](https://github.com/AboutUnityFramework/AsteroidsEntitas) · [entitas-2d-roguelike](https://github.com/AboutUnityFramework/entitas-2d-roguelike) · [bubble-pop-entitas-example](https://github.com/AboutUnityFramework/bubble-pop-entitas-example)
 - **Latios · 框架与演示**　[Latios-Framework](https://github.com/AboutUnityFramework/Latios-Framework) · [LatiosFrameworkMiniDemos](https://github.com/AboutUnityFramework/LatiosFrameworkMiniDemos) · [Kinemation-Skinning-Prototype](https://github.com/AboutUnityFramework/Kinemation-Skinning-Prototype)
 - **Morpeh 与辅助工具**　[morpeh](https://github.com/AboutUnityFramework/morpeh) · [morpeh.helpers](https://github.com/AboutUnityFramework/morpeh.helpers)
@@ -47,3 +47,11 @@
 ---
 
 [浏览本组织全部仓库](https://github.com/orgs/AboutUnityFramework/repositories)
+
+## 相关项目
+
+[AbooutCSharp/Arch](https://github.com/AbooutCSharp/Arch) · [AbooutCSharp/Arch.Extended](https://github.com/AbooutCSharp/Arch.Extended) · [AboutUnity/EntitiesEvents](https://github.com/AboutUnity/EntitiesEvents) · [AboutUnity/GameFrameX](https://github.com/AboutUnity/GameFrameX) · [AboutUnity/Mixamo-For-Unity-DOTS](https://github.com/AboutUnity/Mixamo-For-Unity-DOTS) · [AboutUnityMath/NativeOctree](https://github.com/AboutUnityMath/NativeOctree) · [AboutUnityMath/NativeQuadtree](https://github.com/AboutUnityMath/NativeQuadtree)
+
+## 相关专题
+
+[Unity 总目录与通用组件](https://github.com/AboutUnity) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge)
