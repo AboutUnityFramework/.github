@@ -10,7 +10,7 @@
 
 - **FishNet · 第三人称客户端预测与 Steam 适配**　[FishNet-ThirdPersonPrediction](https://github.com/AboutUnityFramework/FishNet-ThirdPersonPrediction) · [FishySteamworks](https://github.com/AboutUnityFramework/FishySteamworks)
 - **Fantasy · 核心与 Unity 端**　[Fantasy](https://github.com/AboutUnityFramework/Fantasy) · [Fantasy.Unity](https://github.com/AboutUnityFramework/Fantasy.Unity)
-- **ET · 示例、网络拆分与多人玩法**　[ETPro](https://github.com/AboutUnityFramework/ETPro) · [GameNetty](https://github.com/AboutUnityFramework/GameNetty) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes)
+- **ET · 示例、网络拆分与多人玩法**　[ETPro](https://github.com/AboutUnityFramework/ETPro) · [GameNetty](https://github.com/AboutUnityFramework/GameNetty) · [Legends-Of-Heroes](https://github.com/AboutUnityFramework/Legends-Of-Heroes)（master、ET10、ET8.1、ET7.2+）
 - **帧同步 · 不同实现与示例**　[LockstepFramework_bazhi](https://github.com/AboutUnityFramework/LockstepFramework_bazhi) · [LockstepRTSEngine](https://github.com/AboutUnityFramework/LockstepRTSEngine) · [UnityLockStepDemo](https://github.com/AboutUnityFramework/UnityLockStepDemo)
 - **多人协作示例**　[com.unity.multiplayer.samples.coop](https://github.com/AboutUnityFramework/com.unity.multiplayer.samples.coop)
 
@@ -36,7 +36,7 @@
 - **LeoECS Lite · 主库与调试器**　[ecslite](https://github.com/AboutUnityFramework/ecslite) · [EcsLiteDebugger](https://github.com/AboutUnityFramework/EcsLiteDebugger)
 - **DragonECS · 小行星示例**　[asteroids](https://github.com/AboutUnityFramework/asteroids)
 - **DOTS · 入门与系统示例**　[DOTSSample](https://github.com/AboutUnityFramework/DOTSSample) · [ECS_UtilityAI](https://github.com/AboutUnityFramework/ECS_UtilityAI) · [Voxelman](https://github.com/AboutUnityFramework/Voxelman) · [AngryBots_ECS](https://github.com/AboutUnityFramework/AngryBots_ECS)
-- **DOTS · 游戏与联网**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [AboutUnityGame/ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · [ECSCombat](https://github.com/AboutUnityFramework/ECSCombat) · [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO)
+- **DOTS · 游戏与联网**　[MinecraftECS](https://github.com/AboutUnityFramework/MinecraftECS) · [BabyBenjamins](https://github.com/AboutUnityFramework/BabyBenjamins) · [AboutUnityGame/ECS-Network-Racing-Sample](https://github.com/AboutUnityGame/ECS-Network-Racing-Sample) · [ECSCombat](https://github.com/AboutUnityFramework/ECSCombat) · [UnityMMO](https://github.com/AboutUnityFramework/UnityMMO)（master、dev，克隆时请递归检出子模块）
 - **Entitas · 回放、街机与回合示例**　[Entitas-Replay-Demo](https://github.com/AboutUnityFramework/Entitas-Replay-Demo) · [AsteroidsEntitas](https://github.com/AboutUnityFramework/AsteroidsEntitas) · [entitas-2d-roguelike](https://github.com/AboutUnityFramework/entitas-2d-roguelike) · [bubble-pop-entitas-example](https://github.com/AboutUnityFramework/bubble-pop-entitas-example)
 - **Latios · 框架与演示**　[Latios-Framework](https://github.com/AboutUnityFramework/Latios-Framework) · [LatiosFrameworkMiniDemos](https://github.com/AboutUnityFramework/LatiosFrameworkMiniDemos) · [Kinemation-Skinning-Prototype](https://github.com/AboutUnityFramework/Kinemation-Skinning-Prototype)
 - **Morpeh 与辅助工具**　[morpeh](https://github.com/AboutUnityFramework/morpeh) · [morpeh.helpers](https://github.com/AboutUnityFramework/morpeh.helpers)
