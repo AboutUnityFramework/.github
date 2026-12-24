@@ -56,7 +56,7 @@
 
 - [CosmosEngine](https://github.com/AboutUnityFramework/CosmosEngine) 提供 Unity 游戏框架。
 
-[AbooutCSharp/Arch](https://github.com/AbooutCSharp/Arch) · [AbooutCSharp/Arch.Extended](https://github.com/AbooutCSharp/Arch.Extended) · [AboutUnity/EntitiesEvents](https://github.com/AboutUnity/EntitiesEvents) · [AboutUnity/GameFrameX](https://github.com/AboutUnity/GameFrameX) · [AboutUnity/Mixamo-For-Unity-DOTS](https://github.com/AboutUnity/Mixamo-For-Unity-DOTS) · [AboutUnityMath/NativeOctree](https://github.com/AboutUnityMath/NativeOctree) · [AboutUnityMath/NativeQuadtree](https://github.com/AboutUnityMath/NativeQuadtree)
+[AbooutCSharp/Arch](https://github.com/AbooutCSharp/Arch) · [AbooutCSharp/Arch.Extended](https://github.com/AbooutCSharp/Arch.Extended) · [AboutUnity/EntitiesEvents](https://github.com/AboutUnity/EntitiesEvents) · [AboutUnity/GameFrameX](https://github.com/AboutUnity/GameFrameX) · [AboutUnityAnimation/Mixamo-For-Unity-DOTS](https://github.com/AboutUnityAnimation/Mixamo-For-Unity-DOTS) · [AboutUnityMath/NativeOctree](https://github.com/AboutUnityMath/NativeOctree) · [AboutUnityMath/NativeQuadtree](https://github.com/AboutUnityMath/NativeQuadtree)
 
 ## 相关专题
 
@@ -65,3 +65,7 @@
 ## 网络通信专题
 
 [通用网络协议与通信框架](https://github.com/AboutNetworking) · [DarkRift](https://github.com/AboutNetworking/DarkRift)
+
+## 动画开发
+
+[Animator 参数管理](https://github.com/AboutUnityAnimation/unity-animator-helpers) · [动画与时间线](https://github.com/AboutUnityAnimation)
