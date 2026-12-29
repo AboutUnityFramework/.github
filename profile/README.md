@@ -16,6 +16,7 @@
 
 ## 插件与界面
 
+- [SUIFW](https://github.com/AboutUnityFramework/SUIFW)　Unity 2018 界面框架，含登录、角色选择和游戏面板示例。
 - **BepInEx · 主库、屏幕控制台与通用插件**　[BepInEx](https://github.com/AboutUnityFramework/BepInEx) · [DeveloperConsole](https://github.com/AboutUnityFramework/DeveloperConsole) · [BepInEx.Utility](https://github.com/AboutUnityFramework/BepInEx.Utility) · [BepisPlugins](https://github.com/AboutUnityFramework/BepisPlugins)
 - **FairyGUI · 主库、工作流与代码生成**　[FairyGUI-unity](https://github.com/AboutUnityFramework/FairyGUI-unity) · [FGUIWorkFlow](https://github.com/AboutUnityFramework/FGUIWorkFlow) · [fgui_plugin_gen_code](https://github.com/AboutUnityFramework/fgui_plugin_gen_code) · [Unity-Xlua-FairyGui-AssetBundle](https://github.com/AboutUnityFramework/Unity-Xlua-FairyGui-AssetBundle)
 - **界面绑定与 MVVM**　[loxodon-framework](https://github.com/AboutUnityFramework/loxodon-framework) · [Unity-Weld](https://github.com/AboutUnityFramework/Unity-Weld) · [ugui-mvvm](https://github.com/AboutUnityFramework/ugui-mvvm)
